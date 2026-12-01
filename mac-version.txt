@@ -11,8 +11,8 @@ note = 照片墙设置页可以按编号放照片，也可以另外加照片。
 note = 音乐页新增播放器默认控制。
 note = 音乐页的 ⓘ 可以查看说明了。
 
-setup = Gitee | https://gitee.com/Yokky19/r07-update/releases/download/mac-v1.8.0/R07-Mac-v1.8.0.zip
-setup = GitHub | https://github.com/sinyola1314/R07-update/releases/download/mac-v1.8.0/R07-Mac-v1.8.0.zip
-sha256 = 76d853c84b2407cceb43f181a63a4b74640b0d56307f0ea46b9b0de5bd369d12
+setup = Gitee | https://gitee.com/Yokky19/r07-update/releases/download/mac-v2.0.0/R07-Mac-v2.0.0.zip
+setup = GitHub | https://github.com/sinyola1314/R07-update/releases/download/mac-v2.0.0/R07-Mac-v2.0.0.zip
+sha256 = e72d8b70e692cbd090d45c409847a23e8123ebc3c7b6923039f3c28450191bfd
 download = Gitee | https://gitee.com/Yokky19/r07-update/releases
 download = GitHub | https://github.com/sinyola1314/R07-update/releases
