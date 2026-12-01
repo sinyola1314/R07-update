@@ -1,5 +1,5 @@
-version = 1.8.0
-date = 2026-11-27
+version = 2.0.0
+date = 2026-12-01
 note = 便签换成新版样子：鼠标停在便签上，底部出现工具栏。
 note = 便签新增 Aa 文字样式：标题、粗体、斜体、下划线、删除线、对齐、字体颜色、背景颜色、划线。
 note = 便签新增 ≡ 更多菜单，置顶时可以选择保持贴纸。
@@ -13,6 +13,6 @@ note = 音乐页的 ⓘ 可以查看说明了。
 
 setup = Gitee | https://gitee.com/Yokky19/r07-update/releases/download/mac-v1.8.0/R07-Mac-v1.8.0.zip
 setup = GitHub | https://github.com/sinyola1314/R07-update/releases/download/mac-v1.8.0/R07-Mac-v1.8.0.zip
-sha256 = f9e52bd5e09644a22fc64ab7cea015cf0ed804f663971e538b3dd692d4c2227d
+sha256 = 76d853c84b2407cceb43f181a63a4b74640b0d56307f0ea46b9b0de5bd369d12
 download = Gitee | https://gitee.com/Yokky19/r07-update/releases
 download = GitHub | https://github.com/sinyola1314/R07-update/releases
